@@ -1,77 +1,47 @@
 function publicarProducto(){
 
+    let nombre = document.getElementById("nombreProducto").value;
+    let precio = document.getElementById("precioProducto").value;
+    let descripcion = document.getElementById("descripcionProducto").value;
 
-let nombre =
-document.getElementById("nombreProducto").value;
+    let archivo = document.getElementById("imagenProducto").files[0];
 
+    if(nombre=="" || precio==""){
+        alert("Completa los datos del producto");
+        return;
+    }
 
-let precio =
-document.getElementById("precioProducto").value;
+    if(!archivo){
+        alert("Selecciona una imagen");
+        return;
+    }
 
+    let lector = new FileReader();
 
-let descripcion =
-document.getElementById("descripcionProducto").value;
+    lector.onload = function(e){
 
+        let producto = {
 
-let imagen =
-document.getElementById("imagenProducto").value;
+            nombre: nombre,
+            precio: precio,
+            descripcion: descripcion,
+            imagen: e.target.result
 
+        };
 
+        let productos = JSON.parse(localStorage.getItem("productos")) || [];
 
-if(nombre=="" || precio==""){
+        productos.push(producto);
 
-alert("Completa los datos del producto");
+        localStorage.setItem("productos", JSON.stringify(productos));
 
-return;
+        alert("Producto publicado correctamente 📦");
 
-}
+        window.location.href = "index.html";
 
+    };
 
-
-let producto={
-
-
-nombre:nombre,
-
-precio:precio,
-
-descripcion:descripcion,
-
-imagen:imagen
-
-
-};
-
-
-
-let productos = JSON.parse(
-
-localStorage.getItem("productos")
-
-) || [];
-
-
-
-productos.push(producto);
-
-
-
-localStorage.setItem(
-
-"productos",
-
-JSON.stringify(productos)
-
-);
-
-
-
-alert("Producto publicado correctamente 📦");
-
-
-
-window.location.href="index.html";
-
+    lector.readAsDataURL(archivo);
 
 }
 
