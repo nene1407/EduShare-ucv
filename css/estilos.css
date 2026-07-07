@@ -1,0 +1,315 @@
+/* ===== CONFIGURACIÓN GENERAL ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+
+/* ===== HEADER ===== */
+
+header{
+
+    background:#0057D8;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 50px;
+
+}
+
+
+header h1{
+
+    font-size:28px;
+
+}
+
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+
+    margin-left:25px;
+
+    font-weight:bold;
+
+}
+
+
+nav a:hover{
+
+    color:#FFC107;
+
+}
+
+
+
+/* ===== BANNER PRINCIPAL ===== */
+.hero{
+
+    background:
+    linear-gradient(
+        rgba(50,50,50,0.45),
+        rgba(50,50,50,0.45)
+    ),
+    url("../img/universidad.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+
+    text-align:center;
+
+    padding:300px 20px;
+
+.hero h2{
+
+    font-size:60px;
+    font-weight:800;
+    letter-spacing:1px;
+    margin-bottom:25px;
+
+    text-shadow: 
+    2px 2px 8px rgba(218, 16, 16, 0.7);
+}
+
+.hero p{
+
+    font-size:24px;
+    line-height:1.6;
+    max-width:800px;
+    margin:auto;
+
+    text-shadow:
+    2px 2px 6px rgba(0,0,0,0.7);
+
+}
+.hero-contenido{
+
+    background:rgba(175, 175, 175, 0.45);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    backdrop-filter:blur(5px);
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+}
+
+
+
+
+/* ===== PRODUCTOS ===== */
+
+
+.titulo{
+
+    text-align:center;
+
+    margin:40px 0;
+
+    color:#afafaf;
+
+}
+
+
+
+.productos{
+
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    padding:20px;
+
+
+}
+
+
+
+.card{
+
+
+    background:white;
+
+    width:280px;
+
+    border-radius:15px;
+
+
+    padding:20px;
+
+
+    text-align:center;
+
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.card img{
+
+    width:100%;
+
+    border-radius:10px;
+
+}
+
+
+
+.card h3{
+
+    margin:15px 0;
+
+}
+
+
+
+.card p{
+
+    font-size:22px;
+
+    color:#0057D8;
+
+    font-weight:bold;
+
+}
+
+
+
+button{
+
+
+    background:#FFC107;
+
+    border:none;
+
+
+    padding:12px 25px;
+
+
+    border-radius:8px;
+
+
+    cursor:pointer;
+
+
+    margin-top:15px;
+
+
+    font-weight:bold;
+
+
+}
+
+
+
+button:hover{
+
+
+    background:#ff9800;
+
+
+}
+
+
+
+/* ===== FOOTER ===== */
+
+
+footer{
+
+
+    background:#222;
+
+
+    color:white;
+
+
+    text-align:center;
+
+
+    padding:20px;
+
+
+    margin-top:50px;
+
+
+}
+
+
+
+/* ===== estilo formularios===== */
+
+.formulario{
+
+background:white;
+
+width:400px;
+
+margin:50px auto;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px #ccc;
+
+text-align:center;
+
+}
+
+
+.formulario input{
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0;
+
+border-radius:8px;
+
+border:1px solid #ccc;
+
+}

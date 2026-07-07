@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Publicar Producto - EduShare-UCV</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🎓 EduShare-UCV</h1>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+<a href="publicar.html">Publicar Producto</a>
+<a href="login.html">Cuenta</a>
+
+</nav>
+
+</header>
+
+
+
+<section class="formulario">
+
+
+<h2>Publicar Producto</h2>
+
+
+<input 
+type="text"
+id="nombreProducto"
+placeholder="Nombre del producto">
+
+
+
+<input 
+type="number"
+id="precioProducto"
+placeholder="Precio">
+
+
+
+<textarea 
+id="descripcionProducto"
+placeholder="Descripción del producto">
+</textarea>
+
+
+
+<input 
+type="text"
+id="imagenProducto"
+placeholder="URL de imagen">
+
+
+<button onclick="publicarProducto()">
+
+Publicar Producto
+
+</button>
+
+
+<p id="mensajeProducto"></p>
+
+
+</section>
+
+
+
+<script src="js/productos.js"></script>
+
+<script>
+
+verificarSesion();
+
+</script>
+
+
+</body>
+
+</html>
